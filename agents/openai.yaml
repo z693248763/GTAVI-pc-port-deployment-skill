@@ -1,0 +1,7 @@
+interface:
+  display_name: "GTA6 PC 移植部署助手"
+  short_description: "面向 Windows 新手的 GTA6 PC 社区移植评估与部署指导"
+  default_prompt: "使用 $gta6-pc-port-deployment 帮我部署选定的启动器，并告诉我第一次和以后怎么启动。"
+
+policy:
+  allow_implicit_invocation: true
